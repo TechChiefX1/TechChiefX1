@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://techchiefx.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E6FFF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Akudugu+Muqtadir+%F0%9F%91%8B;Founder%2C+CEO+%26+Senior+Developer;Websites+%E2%80%A2+Web+Apps+%E2%80%A2+Business+Systems;Security+built+into+everything+we+ship" alt="Typing intro" /></a>
+  <a href="https://techchiefx.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E6FFF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Akudugu+Muqtadir;Founder%2C+CEO+%26+Senior+Developer;Websites+%E2%80%A2+Web+Apps+%E2%80%A2+Business+Systems;Security+built+into+everything+we+ship" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -19,38 +19,38 @@
 
 ---
 
-## 👋 About me
+## About me
 
 <img src="assets/muqtadir.png" align="right" width="230" alt="Akudugu Muqtadir" />
 
 I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Technologies](https://techchiefx.com)**, a software development and IT company based in **Sunyani, Bono Region, Ghana**, serving businesses across the country.
 
-- 🏢 At TechChiefX we build **websites, web applications and custom business systems**, and we support them after launch
-- 🔐 I studied cybersecurity, so **strong security is non-negotiable** in every system we build, whatever the package
-- 🤖 Currently working on **AI automation**, and our first **mobile app for Google Play**
-- 🎓 Student at **Sunyani Technical University**
-- 📍 Sunyani, Ghana 🇬🇭
+- At TechChiefX we build **websites, web applications and custom business systems**, and we support them after launch
+- I studied cybersecurity, so **strong security is non-negotiable** in every system we build, whatever the package
+- Currently working on **AI automation**, and our first **mobile app for Google Play**
+- Student at **Sunyani Technical University**
+- Sunyani, Ghana 🇬🇭
 
 <br clear="right" />
 
-## 🛠️ What we build
+## What we build
 
-| | |
+| Service | What it covers |
 |---|---|
-| 💻 **Software Development** | Custom web apps, business systems, dashboards and platforms |
-| 🛒 **Websites & E-commerce** | Fast, mobile-first websites and online stores |
-| 🤖 **AI Chatbots & Automation** | WhatsApp and AI bots, workflow automation |
-| 🔌 **Integrations & Platforms** | APIs, payments, bulk SMS, USSD and voting systems |
-| 📈 **SEO & Digital Growth** | Search visibility and growth for local businesses |
-| 🛡️ **Security, Support & Maintenance** | Secure-by-default builds, monitoring and care plans |
+| **Software Development** | Custom web apps, business systems, dashboards and platforms |
+| **Websites & E-commerce** | Fast, mobile-first websites and online stores |
+| **AI Chatbots & Automation** | WhatsApp and AI bots, workflow automation |
+| **Integrations & Platforms** | APIs, payments, bulk SMS, USSD and voting systems |
+| **SEO & Digital Growth** | Search visibility and growth for local businesses |
+| **Security, Support & Maintenance** | Secure-by-default builds, monitoring and care plans |
 
-## 🧰 Tech stack
+## Tech stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,php,python,fastapi,postgres,mysql,docker,linux,git,github,tailwind,html,css&perline=9" alt="Tech stack" />
 </p>
 
-## 📊 GitHub activity
+## GitHub activity
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=TechChiefX1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=1E6FFF&icon_color=1E6FFF&text_color=C9D1D9" alt="GitHub stats" />
@@ -61,11 +61,11 @@ I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Techn
   <img src="https://streak-stats.demolab.com?user=TechChiefX1&hide_border=true&background=0D1117&ring=1E6FFF&fire=1E6FFF&currStreakLabel=1E6FFF" alt="GitHub streak" />
 </p>
 
-## 🤝 Work with us
+## Work with us
 
 Got a business that needs a website, a system or automation? Every project is scoped and priced to fit your business.
 
-**📩 [hello@techchiefx.com](mailto:hello@techchiefx.com) · 💬 [WhatsApp](https://wa.me/233543736459) · 🌐 [techchiefx.com](https://techchiefx.com)**
+**[hello@techchiefx.com](mailto:hello@techchiefx.com) · [WhatsApp](https://wa.me/233543736459) · [techchiefx.com](https://techchiefx.com)**
 
 <p>
   <a href="https://www.linkedin.com/in/akudugu-muqtadir-0896b4250"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
