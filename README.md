@@ -4,6 +4,10 @@
 </p>
 
 <p align="center">
+  <a href="https://techchiefx.com"><img src="assets/logo.png" width="130" alt="TechChiefX logo" /></a>
+</p>
+
+<p align="center">
   <a href="https://techchiefx.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E6FFF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Akudugu+Muqtadir+%F0%9F%91%8B;Founder%2C+CEO+%26+Senior+Developer;Websites+%E2%80%A2+Web+Apps+%E2%80%A2+Business+Systems;Security+built+into+everything+we+ship" alt="Typing intro" /></a>
 </p>
 
@@ -17,6 +21,8 @@
 
 ## 👋 About me
 
+<img src="assets/muqtadir.png" align="right" width="230" alt="Akudugu Muqtadir" />
+
 I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Technologies](https://techchiefx.com)**, a software development and IT company based in **Sunyani, Bono Region, Ghana**, serving businesses across the country.
 
 - 🏢 At TechChiefX we build **websites, web applications and custom business systems**, and we support them after launch
@@ -24,6 +30,8 @@ I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Techn
 - 🤖 Currently working on **AI automation**, and our first **mobile app for Google Play**
 - 🎓 Student at **Sunyani Technical University**
 - 📍 Sunyani, Ghana 🇬🇭
+
+<br clear="right" />
 
 ## 🛠️ What we build
 
