@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://techchiefx.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E6FFF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Akudugu+Muqtadir;Founder%2C+CEO+%26+Senior+Developer;Websites+%E2%80%A2+Web+Apps+%E2%80%A2+Business+Systems;Security+built+into+everything+we+ship" alt="Typing intro" /></a>
+  <a href="https://techchiefx.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E6FFF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Akudugu+Muqtadir;Founder%2C+TechChiefX+Technologies;Websites+%E2%80%A2+Web+Apps+%E2%80%A2+Business+Systems;Based+in+Sunyani%2C+Ghana" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -21,17 +21,14 @@
 
 ## About me
 
-<img src="assets/muqtadir.png" align="right" width="230" alt="Akudugu Muqtadir" />
+<p align="center">
+  <img src="assets/muqtadir.png" width="200" alt="Akudugu Muqtadir" />
+</p>
 
-I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Technologies](https://techchiefx.com)**, a software development and IT company based in **Sunyani, Bono Region, Ghana**, serving businesses across the country.
+I'm **Akudugu Muqtadir**, founder of **[TechChiefX Technologies](https://techchiefx.com)** in Sunyani, Ghana 🇬🇭. We build websites, web applications and business systems, with security built into every project.
 
-- At TechChiefX we build **websites, web applications and custom business systems**, and we support them after launch
-- I studied cybersecurity, so **strong security is non-negotiable** in every system we build, whatever the package
-- Currently working on **AI automation**, and our first **mobile app for Google Play**
+- Currently working on **AI automation** and our first **mobile app for Google Play**
 - Student at **Sunyani Technical University**
-- Sunyani, Ghana 🇬🇭
-
-<br clear="right" />
 
 ## What we build
 
@@ -42,7 +39,7 @@ I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Techn
 | **AI Chatbots & Automation** | WhatsApp and AI bots, workflow automation |
 | **Integrations & Platforms** | APIs, payments, bulk SMS, USSD and voting systems |
 | **SEO & Digital Growth** | Search visibility and growth for local businesses |
-| **Security, Support & Maintenance** | Secure-by-default builds, monitoring and care plans |
+| **Support & Maintenance** | Fixes, updates and care plans after delivery |
 
 ## Tech stack
 
