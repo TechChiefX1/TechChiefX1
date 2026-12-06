@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://techchiefx.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E6FFF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Akudugu+Muqtadir;Founder%2C+TechChiefX+Technologies;Websites+%E2%80%A2+Web+Apps+%E2%80%A2+Business+Systems;Based+in+Sunyani%2C+Ghana" alt="Typing intro" /></a>
+  <a href="https://techchiefx.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E6FFF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Muqtadir;Founder%2C+TechChiefX+Technologies;Websites+%E2%80%A2+Web+Apps+%E2%80%A2+Business+Systems;Based+in+Sunyani%2C+Ghana" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -22,13 +22,16 @@
 ## About me
 
 <p align="center">
-  <img src="assets/muqtadir.png" width="200" alt="Akudugu Muqtadir" />
+  <img src="assets/muqtadir.png" width="200" alt="Muqtadir" />
 </p>
 
-I'm **Akudugu Muqtadir**, founder of **[TechChiefX Technologies](https://techchiefx.com)** in Sunyani, Ghana 🇬🇭. We build websites, web applications and business systems, with security built into every project.
+I'm **Muqtadir**, founder of **[TechChiefX Technologies](https://techchiefx.com)**, a registered software development and IT company in Sunyani, Ghana 🇬🇭.
 
-- Currently working on **AI automation** and our first **mobile app for Google Play**
-- Student at **Sunyani Technical University**
+At TechChiefX we build websites, web applications and custom business systems, and we provide IT support for the businesses we work with.
+
+Every project is planned and priced around the client's business, and security is built in from the start, whatever the size of the project.
+
+Alongside running TechChiefX, I'm a student at **Sunyani Technical University**.
 
 ## What we build
 
