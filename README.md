@@ -53,8 +53,8 @@ I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Techn
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TechChiefX1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=1E6FFF&icon_color=1E6FFF&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechChiefX1&layout=compact&hide_border=true&bg_color=0D1117&title_color=1E6FFF&text_color=C9D1D9" alt="Top languages" />
+  <img height="170" src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img height="170" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages" />
 </p>
 
 <p align="center">
