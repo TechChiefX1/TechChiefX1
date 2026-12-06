@@ -58,7 +58,7 @@ I'm **Akudugu Muqtadir**, Founder, CEO & Senior Developer of **[TechChiefX Techn
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TechChiefX1&hide_border=true&background=0D1117&ring=1E6FFF&fire=1E6FFF&currStreakLabel=1E6FFF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=TechChiefX1&hide_border=true&background=0D1117&stroke=30363D&ring=1E6FFF&fire=1E6FFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=1E6FFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
 </p>
 
 ## Work with us
